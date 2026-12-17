@@ -10,6 +10,7 @@
         }
     ],
     "require": {
-        "onelogin/php-saml": "^3.4"
+        "onelogin/php-saml": "^3.8.1",
+        "robrichards/xmlseclibs": "^4.0.2"
     }
 }
